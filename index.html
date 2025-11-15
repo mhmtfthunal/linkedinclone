@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Clone</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-linkedin text-primary" style="font-size: 2rem;"></i>
+            </a>
+            <div class="search-box flex-grow-1 mx-3">
+                <i class="bi bi-search"></i>
+                <input type="text" class="form-control" placeholder="Ara">
+            </div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active text-center" href="#">
+                            <i class="bi bi-house-door-fill d-block"></i>
+                            <small>Ana Sayfa</small>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-center" href="#">
+                            <i class="bi bi-people-fill d-block"></i>
+                            <small>Ağım</small>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-center" href="#">
+                            <i class="bi bi-briefcase-fill d-block"></i>
+                            <small>İş İlanları</small>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-center" href="#">
+                            <i class="bi bi-chat-dots-fill d-block"></i>
+                            <small>Mesajlaşma</small>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-center" href="#">
+                            <i class="bi bi-bell-fill d-block"></i>
+                            <small>Bildirimler</small>
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link text-center dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            <img src="https://media.licdn.com/dms/image/v2/D4D03AQGeNXtoeeOr9Q/profile-displayphoto-scale_200_200/B4DZmmwSZwG8AY-/0/1759439304081?e=1764806400&v=beta&t=9g-3hSmrBmXNFd-R5Di1JPbrmrc38HGsx5joknyoAb8" class="rounded-circle d-block mx-auto" width="32" height="32" alt="Profile">
+                            <small>Ben</small>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Profil</a></li>
+                            <li><a class="dropdown-item" href="#">Ayarlar</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Çıkış Yap</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Left Sidebar -->
+            <div class="col-lg-3">
+                <div class="card mb-3">
+                    <div class="card-cover"></div>
+                    <div class="card-body text-center">
+                        <img src="https://media.licdn.com/dms/image/v2/D4D03AQGeNXtoeeOr9Q/profile-displayphoto-scale_200_200/B4DZmmwSZwG8AY-/0/1759439304081?e=1764806400&v=beta&t=9g-3hSmrBmXNFd-R5Di1JPbrmrc38HGsx5joknyoAb8" class="profile-img rounded-circle mb-2" alt="Profile">
+                        <h6 class="mb-0">M. Fatih ÜNAL</h6>
+                        <small class="text-muted">Yazılım Geliştirici</small>
+                        <hr>
+                        <div class="d-flex justify-content-between small">
+                            <span class="text-muted">Profil görüntüleyenler</span>
+                            <span class="text-primary fw-bold">127</span>
+                        </div>
+                        <div class="d-flex justify-content-between small mt-2">
+                            <span class="text-muted">Gönderi gösterimleri</span>
+                            <span class="text-primary fw-bold">1,054</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <h6 class="card-title">Son Görüntülenenler</h6>
+                        <div class="recent-item">
+                            <i class="bi bi-hash"></i>
+                            <span>javascript</span>
+                        </div>
+                        <div class="recent-item">
+                            <i class="bi bi-hash"></i>
+                            <span>webgeliştirme</span>
+                        </div>
+                        <div class="recent-item">
+                            <i class="bi bi-hash"></i>
+                            <span>react</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Feed -->
+            <div class="col-lg-6">
+                <!-- Post Creation Box -->
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex">
+                            <img src="https://media.licdn.com/dms/image/v2/D4D03AQGeNXtoeeOr9Q/profile-displayphoto-scale_200_200/B4DZmmwSZwG8AY-/0/1759439304081?e=1764806400&v=beta&t=9g-3hSmrBmXNFd-R5Di1JPbrmrc38HGsx5joknyoAb8" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <input type="text" class="form-control rounded-pill" placeholder="Bir gönderi başlat">
+                        </div>
+                        <div class="d-flex justify-content-around mt-3">
+                            <button class="btn btn-light">
+                                <i class="bi bi-image text-primary"></i> Fotoğraf
+                            </button>
+                            <button class="btn btn-light">
+                                <i class="bi bi-play-btn text-success"></i> Video
+                            </button>
+                            <button class="btn btn-light">
+                                <i class="bi bi-calendar-event text-warning"></i> Etkinlik
+                            </button>
+                            <button class="btn btn-light">
+                                <i class="bi bi-file-text text-danger"></i> Makale
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Posts -->
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0">Ayşe Demir</h6>
+                                <small class="text-muted">Proje Yöneticisi • 2s</small>
+                            </div>
+                            <button class="btn btn-link text-muted">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                        </div>
+                        <p>Yeni projemizi başarıyla tamamladık! Ekip çalışmasının gücü 🚀 #proje #başarı</p>
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=600&h=300&fit=crop" class="img-fluid rounded mb-3" alt="Post">
+                        <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="bi bi-hand-thumbs-up-fill text-primary"></i> 245</span>
+                            <span>38 yorum • 12 paylaşım</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-around">
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-hand-thumbs-up"></i> Beğen
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-chat"></i> Yorum Yap
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-share"></i> Paylaş
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-send"></i> Gönder
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/75.jpg" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0">Mehmet Kaya</h6>
+                                <small class="text-muted">Yazılım Mimarı • 1sa</small>
+                            </div>
+                            <button class="btn btn-link text-muted">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                        </div>
+                        <p>Clean Code prensipleri hakkında yeni bir makale yazdım. Yazılım geliştirme süreçlerinizi iyileştirmek için mutlaka okuyun! 📚💻</p>
+                        <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="bi bi-hand-thumbs-up-fill text-primary"></i> 189</span>
+                            <span>24 yorum • 8 paylaşım</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-around">
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-hand-thumbs-up"></i> Beğen
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-chat"></i> Yorum Yap
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-share"></i> Paylaş
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-send"></i> Gönder
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0">Zeynep Arslan</h6>
+                                <small class="text-muted">UX Designer • 3sa</small>
+                            </div>
+                            <button class="btn btn-link text-muted">
+                                <i class="bi bi-three-dots"></i>
+                            </button>
+                        </div>
+                        <p>Kullanıcı deneyimi tasarımında dikkat edilmesi gereken 5 önemli nokta! 🎨✨</p>
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=300&fit=crop" class="img-fluid rounded mb-3" alt="Post">
+                        <div class="d-flex justify-content-between text-muted small mb-2">
+                            <span><i class="bi bi-hand-thumbs-up-fill text-primary"></i> 312</span>
+                            <span>45 yorum • 19 paylaşım</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-around">
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-hand-thumbs-up"></i> Beğen
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-chat"></i> Yorum Yap
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-share"></i> Paylaş
+                            </button>
+                            <button class="btn btn-light flex-fill">
+                                <i class="bi bi-send"></i> Gönder
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-lg-3">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h6 class="mb-0">LinkedIn Haberleri</h6>
+                            <i class="bi bi-info-circle text-muted"></i>
+                        </div>
+                        <div class="news-item">
+                            <h6>Teknoloji sektöründe yeni trendler</h6>
+                            <small class="text-muted">2 saat önce • 1,234 okuyucu</small>
+                        </div>
+                        <div class="news-item">
+                            <h6>Uzaktan çalışma modelleri</h6>
+                            <small class="text-muted">4 saat önce • 987 okuyucu</small>
+                        </div>
+                        <div class="news-item">
+                            <h6>Yapay zeka ve iş dünyası</h6>
+                            <small class="text-muted">6 saat önce • 2,156 okuyucu</small>
+                        </div>
+                        <div class="news-item">
+                            <h6>Startup ekosistemi büyüyor</h6>
+                            <small class="text-muted">8 saat önce • 756 okuyucu</small>
+                        </div>
+                        <div class="news-item">
+                            <h6>Dijital pazarlama stratejileri</h6>
+                            <small class="text-muted">10 saat önce • 1,543 okuyucu</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-body">
+                        <h6 class="mb-3">Bugün görüntülenenler</h6>
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/54.jpg" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0 small">Can Öztürk</h6>
+                                <small class="text-muted">Full Stack Developer</small>
+                            </div>
+                            <button class="btn btn-outline-primary btn-sm">Takip Et</button>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0 small">Elif Şahin</h6>
+                                <small class="text-muted">Data Scientist</small>
+                            </div>
+                            <button class="btn btn-outline-primary btn-sm">Takip Et</button>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <img src="https://randomuser.me/api/portraits/men/22.jpg" class="rounded-circle me-2" width="48" height="48" alt="Profile">
+                            <div class="flex-grow-1">
+                                <h6 class="mb-0 small">Burak Yıldız</h6>
+                                <small class="text-muted">Product Manager</small>
+                            </div>
+                            <button class="btn btn-outline-primary btn-sm">Takip Et</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-light mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="footer-links mb-3">
+                        <a href="#" class="text-muted me-3 small">Hakkında</a>
+                        <a href="#" class="text-muted me-3 small">Erişilebilirlik</a>
+                        <a href="#" class="text-muted me-3 small">Yardım Merkezi</a>
+                        <a href="#" class="text-muted me-3 small">Gizlilik ve Koşullar</a>
+                        <a href="#" class="text-muted me-3 small">Reklam Tercihleri</a>
+                        <a href="#" class="text-muted me-3 small">Reklam</a>
+                        <a href="#" class="text-muted me-3 small">İş Çözümleri</a>
+                    </div>
+                    <p class="text-muted small mb-0">
+                        <i class="bi bi-linkedin text-primary"></i> LinkedIn Clone © 2025
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
