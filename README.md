@@ -126,19 +126,6 @@ Katkılarınızı bekliyoruz! Lütfen şu adımları izleyin:
 
 Bu proje eğitim amaçlı geliştirilmiştir ve açık kaynak kodludur.
 
-## 👨‍💻 Geliştirici
-
-**M. Fatih ÜNAL**
-
-- GitHub: [@mhmtfthunal](https://github.com/mhmtfthunal)
-- LinkedIn: [M. Fatih ÜNAL](https://www.linkedin.com/in/mhmtfthunal)
-
-## 📞 İletişim
-
-Sorularınız veya önerileriniz için benimle iletişime geçebilirsiniz.
-
----
-
 ⭐ Bu projeyi beğendiyseniz yıldız vermeyi unutmayın!
 
 **Not:** Bu proje sadece eğitim amaçlıdır ve LinkedIn Inc. ile herhangi bir bağlantısı yoktur.
